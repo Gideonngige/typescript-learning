@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* Language and Module */
+    "target": "ES2020",
+    "module": "NodeNext",
+    // "moduleResolution": "NodeNext",
+
+    /* Libraries */
+    "lib": ["ES2015", "ES2020", "DOM"],
+
+    /* Folder Structure */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Type Safety */
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Compatibility */
+    "esModuleInterop": true,
+    "sourceMap": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
